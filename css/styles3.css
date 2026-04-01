@@ -1,0 +1,33 @@
+#black{
+    background-color: black;
+    height: 170px;
+}
+
+#white{
+    background-color: white;
+    height: 20px;
+    color: white;
+}
+#red{
+    background-color: red;
+    height: 170px;
+    color: red;
+}
+#nyeupe{
+    background-color: white;
+    height: 20px;
+    color: white;
+}
+#green{
+    background-color: green;
+    height: 170px;
+    color: green;
+}
+
+img{
+    margin-left: 370px;
+    margin-bottom: -550px;
+    
+}
+
+  
